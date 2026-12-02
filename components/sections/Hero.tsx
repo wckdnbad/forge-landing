@@ -5,7 +5,7 @@ const dimDot = <span style={{ color: "var(--text-dimmer)" }}>·</span>;
 
 const stats = [
   { val: "3", label: "Personas, one app" },
-  { val: "12", label: "Local foods, day one" },
+  { val: "5", label: "Local staples, built in" },
   { val: "0", label: "Subscription required" },
 ];
 
